@@ -78,7 +78,7 @@ function App() {
   }, []);
 
   return (
-    <div className="no-select" style={{ height: '100%' }}>
+    <div className="no-select" style={{ height: '100%', minHeight: '100dvh', width: '100%', display: 'flex', flexDirection: 'column', overflow: 'hidden' }}>
       {screen === 'LANDING' && <LandingScreen onPlay={handlePlay} />}
       {screen === 'SETUP' && (
         <SetupScreen

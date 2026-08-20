@@ -83,10 +83,16 @@ export const GameScreen: React.FC<GameScreenProps> = ({ config, onWin }) => {
         const doc = await pdfBookLoader.loadDocument(book.pdfPath);
         const actualPage = Math.min(Math.max(1, pageNum), doc.numPages);
         const container = boardContainerRef.current;
-        const containerRect = container.getBoundingClientRect();
+        const rect = container.getBoundingClientRect();
+        const computedStyle = window.getComputedStyle(container);
+        const paddingX = (parseFloat(computedStyle.paddingLeft) || 0) + (parseFloat(computedStyle.paddingRight) || 0);
+        const paddingY = (parseFloat(computedStyle.paddingTop) || 0) + (parseFloat(computedStyle.paddingBottom) || 0);
 
-        const availWidth = Math.max(260, Math.floor((container.clientWidth || containerRect.width || window.innerWidth) - 8));
-        const availHeight = Math.max(300, Math.floor((container.clientHeight || containerRect.height || (window.innerHeight - 100)) - 8));
+        const clientW = container.clientWidth > 0 ? container.clientWidth - paddingX : (rect.width > 0 ? rect.width - paddingX : window.innerWidth - 16);
+        const clientH = container.clientHeight > 0 ? container.clientHeight - paddingY : (rect.height > 0 ? rect.height - paddingY : (window.innerHeight - 96));
+
+        const availWidth = Math.max(160, Math.floor(clientW - 4));
+        const availHeight = Math.max(200, Math.floor(clientH - 4));
 
         const dims = await pdfPageRenderer.renderPage(
           doc,
@@ -253,7 +259,7 @@ export const GameScreen: React.FC<GameScreenProps> = ({ config, onWin }) => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // Handle window resize & device orientation change
+  // Handle window resize, device orientation change & element ResizeObserver
   useEffect(() => {
     const handleResize = () => {
       const activeId = activePlayer;
@@ -266,14 +272,22 @@ export const GameScreen: React.FC<GameScreenProps> = ({ config, onWin }) => {
     let resizeTimer: ReturnType<typeof setTimeout>;
     const debouncedResize = () => {
       clearTimeout(resizeTimer);
-      resizeTimer = setTimeout(handleResize, 180);
+      resizeTimer = setTimeout(handleResize, 150);
     };
 
     window.addEventListener('resize', debouncedResize);
     window.addEventListener('orientationchange', debouncedResize);
+
+    let resizeObserver: ResizeObserver | null = null;
+    if (typeof ResizeObserver !== 'undefined' && boardContainerRef.current) {
+      resizeObserver = new ResizeObserver(debouncedResize);
+      resizeObserver.observe(boardContainerRef.current);
+    }
+
     return () => {
       window.removeEventListener('resize', debouncedResize);
       window.removeEventListener('orientationchange', debouncedResize);
+      if (resizeObserver) resizeObserver.disconnect();
       clearTimeout(resizeTimer);
     };
   }, [activePlayer, renderCurrentPage]);

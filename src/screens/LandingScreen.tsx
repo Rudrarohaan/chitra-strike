@@ -30,14 +30,14 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ onPlay }) => {
         The classic textbook sharpener-flicking game. Where every illustration is your target.
       </p>
 
-      <div style={{ display: 'flex', gap: '12px', marginBottom: '36px', flexWrap: 'wrap', justifyContent: 'center' }}>
-        <span style={{ padding: '6px 14px', borderRadius: '20px', background: 'var(--color-paper)', border: '1px solid var(--color-ink-lighter)', fontSize: '0.85rem', fontWeight: 600, color: 'var(--color-ink-light)', boxShadow: 'var(--shadow-sm)' }}>
+      <div className={styles.landingBadges}>
+        <span className={styles.landingBadge}>
           📚 5 School Textbooks
         </span>
-        <span style={{ padding: '6px 14px', borderRadius: '20px', background: 'var(--color-paper)', border: '1px solid var(--color-ink-lighter)', fontSize: '0.85rem', fontWeight: 600, color: 'var(--color-ink-light)', boxShadow: 'var(--shadow-sm)' }}>
+        <span className={styles.landingBadge}>
           👥 2-Player Turn Based
         </span>
-        <span style={{ padding: '6px 14px', borderRadius: '20px', background: 'var(--color-paper)', border: '1px solid var(--color-ink-lighter)', fontSize: '0.85rem', fontWeight: 600, color: 'var(--color-ink-light)', boxShadow: 'var(--shadow-sm)' }}>
+        <span className={styles.landingBadge}>
           ⚡ Realistic Physics
         </span>
       </div>
