@@ -1,10 +1,12 @@
 import { Book } from '../types/book';
 
+const base = (typeof import.meta !== 'undefined' && import.meta.env?.BASE_URL ? import.meta.env.BASE_URL : './').replace(/\/$/, '') + '/';
+
 export const BOOKS: Book[] = [
   {
     id: 'science',
     name: 'Science',
-    pdfPath: '/books/science.pdf',
+    pdfPath: `${base}books/science.pdf`,
     coverColor: '#4CAF50',
     coverEmoji: '🔬',
     pageCount: 50,
@@ -12,7 +14,7 @@ export const BOOKS: Book[] = [
   {
     id: 'evs',
     name: 'EVS',
-    pdfPath: '/books/evs.pdf',
+    pdfPath: `${base}books/evs.pdf`,
     coverColor: '#2196F3',
     coverEmoji: '🌍',
     pageCount: 50,
@@ -20,7 +22,7 @@ export const BOOKS: Book[] = [
   {
     id: 'maths',
     name: 'Maths',
-    pdfPath: '/books/maths.pdf',
+    pdfPath: `${base}books/maths.pdf`,
     coverColor: '#FF9800',
     coverEmoji: '📐',
     pageCount: 50,
@@ -28,7 +30,7 @@ export const BOOKS: Book[] = [
   {
     id: 'hindi',
     name: 'Hindi',
-    pdfPath: '/books/hindi.pdf',
+    pdfPath: `${base}books/hindi.pdf`,
     coverColor: '#E91E63',
     coverEmoji: '📖',
     pageCount: 50,
@@ -36,7 +38,7 @@ export const BOOKS: Book[] = [
   {
     id: 'english',
     name: 'English',
-    pdfPath: '/books/english.pdf',
+    pdfPath: `${base}books/english.pdf`,
     coverColor: '#9C27B0',
     coverEmoji: '📚',
     pageCount: 50,

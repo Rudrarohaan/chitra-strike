@@ -2,7 +2,8 @@ import * as pdfjsLib from 'pdfjs-dist';
 
 // PDF.js worker setup
 if (typeof window !== 'undefined') {
-  pdfjsLib.GlobalWorkerOptions.workerSrc = '/pdf.worker.min.mjs';
+  const base = (import.meta.env.BASE_URL || './').replace(/\/$/, '') + '/';
+  pdfjsLib.GlobalWorkerOptions.workerSrc = `${base}pdf.worker.min.mjs`;
 }
 
 export class PdfBookLoader {
