@@ -1,0 +1,1619 @@
+{
+  "bookId": "hindi",
+  "pages": {
+    "1": {
+      "target": {
+        "id": "p1-target-1",
+        "x": 0.644,
+        "y": 0.232,
+        "width": 0.217,
+        "height": 0.201
+      },
+      "targets": [
+        {
+          "id": "p1-target-1",
+          "x": 0.644,
+          "y": 0.232,
+          "width": 0.217,
+          "height": 0.201
+        },
+        {
+          "id": "p1-target-2",
+          "x": 0.119,
+          "y": 0.198,
+          "width": 0.45,
+          "height": 0.38
+        },
+        {
+          "id": "p1-target-3",
+          "x": 0.752,
+          "y": 0.096,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "2": {
+      "target": {
+        "id": "p2-target-1",
+        "x": 0.52,
+        "y": 0.14,
+        "width": 0.32,
+        "height": 0.24
+      },
+      "targets": [
+        {
+          "id": "p2-target-1",
+          "x": 0.52,
+          "y": 0.14,
+          "width": 0.32,
+          "height": 0.24
+        },
+        {
+          "id": "p2-target-2",
+          "x": 0.16,
+          "y": 0.42,
+          "width": 0.28,
+          "height": 0.2
+        },
+        {
+          "id": "p2-target-3",
+          "x": 0.56,
+          "y": 0.64,
+          "width": 0.26,
+          "height": 0.18
+        }
+      ]
+    },
+    "3": {
+      "target": {
+        "id": "p3-target-1",
+        "x": 0.35,
+        "y": 0.18,
+        "width": 0.32,
+        "height": 0.22
+      },
+      "targets": [
+        {
+          "id": "p3-target-1",
+          "x": 0.35,
+          "y": 0.18,
+          "width": 0.32,
+          "height": 0.22
+        },
+        {
+          "id": "p3-target-2",
+          "x": 0.15,
+          "y": 0.5,
+          "width": 0.26,
+          "height": 0.2
+        },
+        {
+          "id": "p3-target-3",
+          "x": 0.62,
+          "y": 0.52,
+          "width": 0.24,
+          "height": 0.19
+        }
+      ]
+    },
+    "4": {
+      "target": {
+        "id": "p4-target-1",
+        "x": 0.16,
+        "y": 0.2,
+        "width": 0.28,
+        "height": 0.22
+      },
+      "targets": [
+        {
+          "id": "p4-target-1",
+          "x": 0.16,
+          "y": 0.2,
+          "width": 0.28,
+          "height": 0.22
+        },
+        {
+          "id": "p4-target-2",
+          "x": 0.6,
+          "y": 0.22,
+          "width": 0.26,
+          "height": 0.2
+        },
+        {
+          "id": "p4-target-3",
+          "x": 0.34,
+          "y": 0.58,
+          "width": 0.34,
+          "height": 0.22
+        }
+      ]
+    },
+    "5": {
+      "target": {
+        "id": "p5-target-1",
+        "x": 0.76,
+        "y": 0.689,
+        "width": 0.12,
+        "height": 0.1
+      },
+      "targets": [
+        {
+          "id": "p5-target-1",
+          "x": 0.76,
+          "y": 0.689,
+          "width": 0.12,
+          "height": 0.1
+        },
+        {
+          "id": "p5-target-2",
+          "x": 0.758,
+          "y": 0.096,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "6": {
+      "target": {
+        "id": "p6-target-1",
+        "x": 0.22,
+        "y": 0.24,
+        "width": 0.3,
+        "height": 0.22
+      },
+      "targets": [
+        {
+          "id": "p6-target-1",
+          "x": 0.22,
+          "y": 0.24,
+          "width": 0.3,
+          "height": 0.22
+        },
+        {
+          "id": "p6-target-2",
+          "x": 0.54,
+          "y": 0.56,
+          "width": 0.28,
+          "height": 0.2
+        }
+      ]
+    },
+    "7": {
+      "target": {
+        "id": "p7-target-1",
+        "x": 0.216,
+        "y": 0.621,
+        "width": 0.45,
+        "height": 0.268
+      },
+      "targets": [
+        {
+          "id": "p7-target-1",
+          "x": 0.216,
+          "y": 0.621,
+          "width": 0.45,
+          "height": 0.268
+        },
+        {
+          "id": "p7-target-2",
+          "x": 0.532,
+          "y": 0.237,
+          "width": 0.145,
+          "height": 0.104
+        },
+        {
+          "id": "p7-target-3",
+          "x": 0.554,
+          "y": 0.404,
+          "width": 0.12,
+          "height": 0.1
+        },
+        {
+          "id": "p7-target-4",
+          "x": 0.133,
+          "y": 0.405,
+          "width": 0.12,
+          "height": 0.107
+        },
+        {
+          "id": "p7-target-5",
+          "x": 0.774,
+          "y": 0.513,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "8": {
+      "target": {
+        "id": "p8-target-1",
+        "x": 0.095,
+        "y": 0.531,
+        "width": 0.3,
+        "height": 0.13
+      },
+      "targets": [
+        {
+          "id": "p8-target-1",
+          "x": 0.095,
+          "y": 0.531,
+          "width": 0.3,
+          "height": 0.13
+        },
+        {
+          "id": "p8-target-2",
+          "x": 0.504,
+          "y": 0.446,
+          "width": 0.377,
+          "height": 0.127
+        },
+        {
+          "id": "p8-target-3",
+          "x": 0.095,
+          "y": 0.351,
+          "width": 0.393,
+          "height": 0.131
+        },
+        {
+          "id": "p8-target-4",
+          "x": 0.643,
+          "y": 0.694,
+          "width": 0.239,
+          "height": 0.12
+        },
+        {
+          "id": "p8-target-5",
+          "x": 0.095,
+          "y": 0.096,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "9": {
+      "target": {
+        "id": "p9-target-1",
+        "x": 0.211,
+        "y": 0.8,
+        "width": 0.2,
+        "height": 0.1
+      },
+      "targets": [
+        {
+          "id": "p9-target-1",
+          "x": 0.211,
+          "y": 0.8,
+          "width": 0.2,
+          "height": 0.1
+        },
+        {
+          "id": "p9-target-2",
+          "x": 0.211,
+          "y": 0.582,
+          "width": 0.196,
+          "height": 0.1
+        },
+        {
+          "id": "p9-target-3",
+          "x": 0.232,
+          "y": 0.693,
+          "width": 0.162,
+          "height": 0.1
+        },
+        {
+          "id": "p9-target-4",
+          "x": 0.223,
+          "y": 0.476,
+          "width": 0.17,
+          "height": 0.1
+        }
+      ]
+    },
+    "10": {
+      "target": {
+        "id": "p10-target-1",
+        "x": 0.16,
+        "y": 0.2,
+        "width": 0.28,
+        "height": 0.22
+      },
+      "targets": [
+        {
+          "id": "p10-target-1",
+          "x": 0.16,
+          "y": 0.2,
+          "width": 0.28,
+          "height": 0.22
+        },
+        {
+          "id": "p10-target-2",
+          "x": 0.6,
+          "y": 0.22,
+          "width": 0.26,
+          "height": 0.2
+        },
+        {
+          "id": "p10-target-3",
+          "x": 0.34,
+          "y": 0.58,
+          "width": 0.34,
+          "height": 0.22
+        }
+      ]
+    },
+    "11": {
+      "target": {
+        "id": "p11-target-1",
+        "x": 0.219,
+        "y": 0.671,
+        "width": 0.447,
+        "height": 0.221
+      },
+      "targets": [
+        {
+          "id": "p11-target-1",
+          "x": 0.219,
+          "y": 0.671,
+          "width": 0.447,
+          "height": 0.221
+        },
+        {
+          "id": "p11-target-2",
+          "x": 0.745,
+          "y": 0.781,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "12": {
+      "target": {
+        "id": "p12-target-1",
+        "x": 0.596,
+        "y": 0.413,
+        "width": 0.286,
+        "height": 0.31
+      },
+      "targets": [
+        {
+          "id": "p12-target-1",
+          "x": 0.596,
+          "y": 0.413,
+          "width": 0.286,
+          "height": 0.31
+        },
+        {
+          "id": "p12-target-2",
+          "x": 0.095,
+          "y": 0.223,
+          "width": 0.279,
+          "height": 0.283
+        },
+        {
+          "id": "p12-target-3",
+          "x": 0.095,
+          "y": 0.588,
+          "width": 0.345,
+          "height": 0.323
+        },
+        {
+          "id": "p12-target-4",
+          "x": 0.095,
+          "y": 0.096,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "13": {
+      "target": {
+        "id": "p13-target-1",
+        "x": 0.481,
+        "y": 0.298,
+        "width": 0.424,
+        "height": 0.38
+      },
+      "targets": [
+        {
+          "id": "p13-target-1",
+          "x": 0.481,
+          "y": 0.298,
+          "width": 0.424,
+          "height": 0.38
+        },
+        {
+          "id": "p13-target-2",
+          "x": 0.119,
+          "y": 0.119,
+          "width": 0.327,
+          "height": 0.292
+        },
+        {
+          "id": "p13-target-3",
+          "x": 0.119,
+          "y": 0.562,
+          "width": 0.326,
+          "height": 0.346
+        }
+      ]
+    },
+    "14": {
+      "target": {
+        "id": "p14-target-1",
+        "x": 0.369,
+        "y": 0.129,
+        "width": 0.45,
+        "height": 0.38
+      },
+      "targets": [
+        {
+          "id": "p14-target-1",
+          "x": 0.369,
+          "y": 0.129,
+          "width": 0.45,
+          "height": 0.38
+        },
+        {
+          "id": "p14-target-2",
+          "x": 0.095,
+          "y": 0.556,
+          "width": 0.426,
+          "height": 0.348
+        }
+      ]
+    },
+    "15": {
+      "target": {
+        "id": "p15-target-1",
+        "x": 0.119,
+        "y": 0.118,
+        "width": 0.388,
+        "height": 0.38
+      },
+      "targets": [
+        {
+          "id": "p15-target-1",
+          "x": 0.119,
+          "y": 0.118,
+          "width": 0.388,
+          "height": 0.38
+        },
+        {
+          "id": "p15-target-2",
+          "x": 0.512,
+          "y": 0.327,
+          "width": 0.393,
+          "height": 0.38
+        },
+        {
+          "id": "p15-target-3",
+          "x": 0.119,
+          "y": 0.581,
+          "width": 0.386,
+          "height": 0.323
+        }
+      ]
+    },
+    "16": {
+      "target": {
+        "id": "p16-target-1",
+        "x": 0.16,
+        "y": 0.2,
+        "width": 0.28,
+        "height": 0.22
+      },
+      "targets": [
+        {
+          "id": "p16-target-1",
+          "x": 0.16,
+          "y": 0.2,
+          "width": 0.28,
+          "height": 0.22
+        },
+        {
+          "id": "p16-target-2",
+          "x": 0.6,
+          "y": 0.22,
+          "width": 0.26,
+          "height": 0.2
+        },
+        {
+          "id": "p16-target-3",
+          "x": 0.34,
+          "y": 0.58,
+          "width": 0.34,
+          "height": 0.22
+        }
+      ]
+    },
+    "17": {
+      "target": {
+        "id": "p17-target-1",
+        "x": 0.2,
+        "y": 0.15,
+        "width": 0.25,
+        "height": 0.2
+      },
+      "targets": [
+        {
+          "id": "p17-target-1",
+          "x": 0.2,
+          "y": 0.15,
+          "width": 0.25,
+          "height": 0.2
+        },
+        {
+          "id": "p17-target-2",
+          "x": 0.62,
+          "y": 0.32,
+          "width": 0.24,
+          "height": 0.21
+        },
+        {
+          "id": "p17-target-3",
+          "x": 0.18,
+          "y": 0.56,
+          "width": 0.27,
+          "height": 0.19
+        },
+        {
+          "id": "p17-target-4",
+          "x": 0.58,
+          "y": 0.68,
+          "width": 0.25,
+          "height": 0.16
+        }
+      ]
+    },
+    "18": {
+      "target": {
+        "id": "p18-target-1",
+        "x": 0.108,
+        "y": 0.188,
+        "width": 0.45,
+        "height": 0.38
+      },
+      "targets": [
+        {
+          "id": "p18-target-1",
+          "x": 0.108,
+          "y": 0.188,
+          "width": 0.45,
+          "height": 0.38
+        },
+        {
+          "id": "p18-target-2",
+          "x": 0.097,
+          "y": 0.096,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "19": {
+      "target": {
+        "id": "p19-target-1",
+        "x": 0.18,
+        "y": 0.16,
+        "width": 0.28,
+        "height": 0.22
+      },
+      "targets": [
+        {
+          "id": "p19-target-1",
+          "x": 0.18,
+          "y": 0.16,
+          "width": 0.28,
+          "height": 0.22
+        },
+        {
+          "id": "p19-target-2",
+          "x": 0.58,
+          "y": 0.38,
+          "width": 0.26,
+          "height": 0.2
+        },
+        {
+          "id": "p19-target-3",
+          "x": 0.25,
+          "y": 0.62,
+          "width": 0.3,
+          "height": 0.18
+        }
+      ]
+    },
+    "20": {
+      "target": {
+        "id": "p20-target-1",
+        "x": 0.119,
+        "y": 0.156,
+        "width": 0.45,
+        "height": 0.256
+      },
+      "targets": [
+        {
+          "id": "p20-target-1",
+          "x": 0.119,
+          "y": 0.156,
+          "width": 0.45,
+          "height": 0.256
+        },
+        {
+          "id": "p20-target-2",
+          "x": 0.095,
+          "y": 0.761,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "21": {
+      "target": {
+        "id": "p21-target-1",
+        "x": 0.119,
+        "y": 0.327,
+        "width": 0.45,
+        "height": 0.25
+      },
+      "targets": [
+        {
+          "id": "p21-target-1",
+          "x": 0.119,
+          "y": 0.327,
+          "width": 0.45,
+          "height": 0.25
+        },
+        {
+          "id": "p21-target-2",
+          "x": 0.393,
+          "y": 0.643,
+          "width": 0.45,
+          "height": 0.242
+        },
+        {
+          "id": "p21-target-3",
+          "x": 0.765,
+          "y": 0.113,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "22": {
+      "target": {
+        "id": "p22-target-1",
+        "x": 0.16,
+        "y": 0.2,
+        "width": 0.28,
+        "height": 0.22
+      },
+      "targets": [
+        {
+          "id": "p22-target-1",
+          "x": 0.16,
+          "y": 0.2,
+          "width": 0.28,
+          "height": 0.22
+        },
+        {
+          "id": "p22-target-2",
+          "x": 0.6,
+          "y": 0.22,
+          "width": 0.26,
+          "height": 0.2
+        },
+        {
+          "id": "p22-target-3",
+          "x": 0.34,
+          "y": 0.58,
+          "width": 0.34,
+          "height": 0.22
+        }
+      ]
+    },
+    "23": {
+      "target": {
+        "id": "p23-target-1",
+        "x": 0.2,
+        "y": 0.15,
+        "width": 0.25,
+        "height": 0.2
+      },
+      "targets": [
+        {
+          "id": "p23-target-1",
+          "x": 0.2,
+          "y": 0.15,
+          "width": 0.25,
+          "height": 0.2
+        },
+        {
+          "id": "p23-target-2",
+          "x": 0.62,
+          "y": 0.32,
+          "width": 0.24,
+          "height": 0.21
+        },
+        {
+          "id": "p23-target-3",
+          "x": 0.18,
+          "y": 0.56,
+          "width": 0.27,
+          "height": 0.19
+        },
+        {
+          "id": "p23-target-4",
+          "x": 0.58,
+          "y": 0.68,
+          "width": 0.25,
+          "height": 0.16
+        }
+      ]
+    },
+    "24": {
+      "target": {
+        "id": "p24-target-1",
+        "x": 0.205,
+        "y": 0.344,
+        "width": 0.12,
+        "height": 0.1
+      },
+      "targets": [
+        {
+          "id": "p24-target-1",
+          "x": 0.205,
+          "y": 0.344,
+          "width": 0.12,
+          "height": 0.1
+        },
+        {
+          "id": "p24-target-2",
+          "x": 0.209,
+          "y": 0.489,
+          "width": 0.12,
+          "height": 0.1
+        },
+        {
+          "id": "p24-target-3",
+          "x": 0.664,
+          "y": 0.622,
+          "width": 0.12,
+          "height": 0.1
+        }
+      ]
+    },
+    "25": {
+      "target": {
+        "id": "p25-target-1",
+        "x": 0.18,
+        "y": 0.16,
+        "width": 0.28,
+        "height": 0.22
+      },
+      "targets": [
+        {
+          "id": "p25-target-1",
+          "x": 0.18,
+          "y": 0.16,
+          "width": 0.28,
+          "height": 0.22
+        },
+        {
+          "id": "p25-target-2",
+          "x": 0.58,
+          "y": 0.38,
+          "width": 0.26,
+          "height": 0.2
+        },
+        {
+          "id": "p25-target-3",
+          "x": 0.25,
+          "y": 0.62,
+          "width": 0.3,
+          "height": 0.18
+        }
+      ]
+    },
+    "26": {
+      "target": {
+        "id": "p26-target-1",
+        "x": 0.524,
+        "y": 0.656,
+        "width": 0.358,
+        "height": 0.248
+      },
+      "targets": [
+        {
+          "id": "p26-target-1",
+          "x": 0.524,
+          "y": 0.656,
+          "width": 0.358,
+          "height": 0.248
+        },
+        {
+          "id": "p26-target-2",
+          "x": 0.095,
+          "y": 0.389,
+          "width": 0.322,
+          "height": 0.254
+        },
+        {
+          "id": "p26-target-3",
+          "x": 0.095,
+          "y": 0.096,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "27": {
+      "target": {
+        "id": "p27-target-1",
+        "x": 0.505,
+        "y": 0.135,
+        "width": 0.4,
+        "height": 0.202
+      },
+      "targets": [
+        {
+          "id": "p27-target-1",
+          "x": 0.505,
+          "y": 0.135,
+          "width": 0.4,
+          "height": 0.202
+        },
+        {
+          "id": "p27-target-2",
+          "x": 0.119,
+          "y": 0.444,
+          "width": 0.45,
+          "height": 0.267
+        }
+      ]
+    },
+    "28": {
+      "target": {
+        "id": "p28-target-1",
+        "x": 0.16,
+        "y": 0.2,
+        "width": 0.28,
+        "height": 0.22
+      },
+      "targets": [
+        {
+          "id": "p28-target-1",
+          "x": 0.16,
+          "y": 0.2,
+          "width": 0.28,
+          "height": 0.22
+        },
+        {
+          "id": "p28-target-2",
+          "x": 0.6,
+          "y": 0.22,
+          "width": 0.26,
+          "height": 0.2
+        },
+        {
+          "id": "p28-target-3",
+          "x": 0.34,
+          "y": 0.58,
+          "width": 0.34,
+          "height": 0.22
+        }
+      ]
+    },
+    "29": {
+      "target": {
+        "id": "p29-target-1",
+        "x": 0.2,
+        "y": 0.15,
+        "width": 0.25,
+        "height": 0.2
+      },
+      "targets": [
+        {
+          "id": "p29-target-1",
+          "x": 0.2,
+          "y": 0.15,
+          "width": 0.25,
+          "height": 0.2
+        },
+        {
+          "id": "p29-target-2",
+          "x": 0.62,
+          "y": 0.32,
+          "width": 0.24,
+          "height": 0.21
+        },
+        {
+          "id": "p29-target-3",
+          "x": 0.18,
+          "y": 0.56,
+          "width": 0.27,
+          "height": 0.19
+        },
+        {
+          "id": "p29-target-4",
+          "x": 0.58,
+          "y": 0.68,
+          "width": 0.25,
+          "height": 0.16
+        }
+      ]
+    },
+    "30": {
+      "target": {
+        "id": "p30-target-1",
+        "x": 0.107,
+        "y": 0.184,
+        "width": 0.45,
+        "height": 0.252
+      },
+      "targets": [
+        {
+          "id": "p30-target-1",
+          "x": 0.107,
+          "y": 0.184,
+          "width": 0.45,
+          "height": 0.252
+        },
+        {
+          "id": "p30-target-2",
+          "x": 0.422,
+          "y": 0.542,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "31": {
+      "target": {
+        "id": "p31-target-1",
+        "x": 0.516,
+        "y": 0.238,
+        "width": 0.363,
+        "height": 0.278
+      },
+      "targets": [
+        {
+          "id": "p31-target-1",
+          "x": 0.516,
+          "y": 0.238,
+          "width": 0.363,
+          "height": 0.278
+        },
+        {
+          "id": "p31-target-2",
+          "x": 0.147,
+          "y": 0.535,
+          "width": 0.274,
+          "height": 0.251
+        },
+        {
+          "id": "p31-target-3",
+          "x": 0.767,
+          "y": 0.096,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "32": {
+      "target": {
+        "id": "p32-target-1",
+        "x": 0.52,
+        "y": 0.14,
+        "width": 0.32,
+        "height": 0.24
+      },
+      "targets": [
+        {
+          "id": "p32-target-1",
+          "x": 0.52,
+          "y": 0.14,
+          "width": 0.32,
+          "height": 0.24
+        },
+        {
+          "id": "p32-target-2",
+          "x": 0.16,
+          "y": 0.42,
+          "width": 0.28,
+          "height": 0.2
+        },
+        {
+          "id": "p32-target-3",
+          "x": 0.56,
+          "y": 0.64,
+          "width": 0.26,
+          "height": 0.18
+        }
+      ]
+    },
+    "33": {
+      "target": {
+        "id": "p33-target-1",
+        "x": 0.35,
+        "y": 0.18,
+        "width": 0.32,
+        "height": 0.22
+      },
+      "targets": [
+        {
+          "id": "p33-target-1",
+          "x": 0.35,
+          "y": 0.18,
+          "width": 0.32,
+          "height": 0.22
+        },
+        {
+          "id": "p33-target-2",
+          "x": 0.15,
+          "y": 0.5,
+          "width": 0.26,
+          "height": 0.2
+        },
+        {
+          "id": "p33-target-3",
+          "x": 0.62,
+          "y": 0.52,
+          "width": 0.24,
+          "height": 0.19
+        }
+      ]
+    },
+    "34": {
+      "target": {
+        "id": "p34-target-1",
+        "x": 0.549,
+        "y": 0.256,
+        "width": 0.333,
+        "height": 0.196
+      },
+      "targets": [
+        {
+          "id": "p34-target-1",
+          "x": 0.549,
+          "y": 0.256,
+          "width": 0.333,
+          "height": 0.196
+        },
+        {
+          "id": "p34-target-2",
+          "x": 0.096,
+          "y": 0.572,
+          "width": 0.391,
+          "height": 0.202
+        },
+        {
+          "id": "p34-target-3",
+          "x": 0.095,
+          "y": 0.433,
+          "width": 0.239,
+          "height": 0.117
+        },
+        {
+          "id": "p34-target-4",
+          "x": 0.101,
+          "y": 0.1,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "35": {
+      "target": {
+        "id": "p35-target-1",
+        "x": 0.2,
+        "y": 0.15,
+        "width": 0.25,
+        "height": 0.2
+      },
+      "targets": [
+        {
+          "id": "p35-target-1",
+          "x": 0.2,
+          "y": 0.15,
+          "width": 0.25,
+          "height": 0.2
+        },
+        {
+          "id": "p35-target-2",
+          "x": 0.62,
+          "y": 0.32,
+          "width": 0.24,
+          "height": 0.21
+        },
+        {
+          "id": "p35-target-3",
+          "x": 0.18,
+          "y": 0.56,
+          "width": 0.27,
+          "height": 0.19
+        },
+        {
+          "id": "p35-target-4",
+          "x": 0.58,
+          "y": 0.68,
+          "width": 0.25,
+          "height": 0.16
+        }
+      ]
+    },
+    "36": {
+      "target": {
+        "id": "p36-target-1",
+        "x": 0.22,
+        "y": 0.24,
+        "width": 0.3,
+        "height": 0.22
+      },
+      "targets": [
+        {
+          "id": "p36-target-1",
+          "x": 0.22,
+          "y": 0.24,
+          "width": 0.3,
+          "height": 0.22
+        },
+        {
+          "id": "p36-target-2",
+          "x": 0.54,
+          "y": 0.56,
+          "width": 0.28,
+          "height": 0.2
+        }
+      ]
+    },
+    "37": {
+      "target": {
+        "id": "p37-target-1",
+        "x": 0.119,
+        "y": 0.096,
+        "width": 0.45,
+        "height": 0.38
+      },
+      "targets": [
+        {
+          "id": "p37-target-1",
+          "x": 0.119,
+          "y": 0.096,
+          "width": 0.45,
+          "height": 0.38
+        },
+        {
+          "id": "p37-target-2",
+          "x": 0.77,
+          "y": 0.118,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "38": {
+      "target": {
+        "id": "p38-target-1",
+        "x": 0.557,
+        "y": 0.258,
+        "width": 0.341,
+        "height": 0.136
+      },
+      "targets": [
+        {
+          "id": "p38-target-1",
+          "x": 0.557,
+          "y": 0.258,
+          "width": 0.341,
+          "height": 0.136
+        },
+        {
+          "id": "p38-target-2",
+          "x": 0.457,
+          "y": 0.635,
+          "width": 0.437,
+          "height": 0.246
+        }
+      ]
+    },
+    "39": {
+      "target": {
+        "id": "p39-target-1",
+        "x": 0.119,
+        "y": 0.384,
+        "width": 0.45,
+        "height": 0.301
+      },
+      "targets": [
+        {
+          "id": "p39-target-1",
+          "x": 0.119,
+          "y": 0.384,
+          "width": 0.45,
+          "height": 0.301
+        },
+        {
+          "id": "p39-target-2",
+          "x": 0.51,
+          "y": 0.665,
+          "width": 0.385,
+          "height": 0.204
+        }
+      ]
+    },
+    "40": {
+      "target": {
+        "id": "p40-target-1",
+        "x": 0.16,
+        "y": 0.2,
+        "width": 0.28,
+        "height": 0.22
+      },
+      "targets": [
+        {
+          "id": "p40-target-1",
+          "x": 0.16,
+          "y": 0.2,
+          "width": 0.28,
+          "height": 0.22
+        },
+        {
+          "id": "p40-target-2",
+          "x": 0.6,
+          "y": 0.22,
+          "width": 0.26,
+          "height": 0.2
+        },
+        {
+          "id": "p40-target-3",
+          "x": 0.34,
+          "y": 0.58,
+          "width": 0.34,
+          "height": 0.22
+        }
+      ]
+    },
+    "41": {
+      "target": {
+        "id": "p41-target-1",
+        "x": 0.622,
+        "y": 0.319,
+        "width": 0.284,
+        "height": 0.275
+      },
+      "targets": [
+        {
+          "id": "p41-target-1",
+          "x": 0.622,
+          "y": 0.319,
+          "width": 0.284,
+          "height": 0.275
+        },
+        {
+          "id": "p41-target-2",
+          "x": 0.766,
+          "y": 0.1,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "42": {
+      "target": {
+        "id": "p42-target-1",
+        "x": 0.22,
+        "y": 0.24,
+        "width": 0.3,
+        "height": 0.22
+      },
+      "targets": [
+        {
+          "id": "p42-target-1",
+          "x": 0.22,
+          "y": 0.24,
+          "width": 0.3,
+          "height": 0.22
+        },
+        {
+          "id": "p42-target-2",
+          "x": 0.54,
+          "y": 0.56,
+          "width": 0.28,
+          "height": 0.2
+        }
+      ]
+    },
+    "43": {
+      "target": {
+        "id": "p43-target-1",
+        "x": 0.18,
+        "y": 0.16,
+        "width": 0.28,
+        "height": 0.22
+      },
+      "targets": [
+        {
+          "id": "p43-target-1",
+          "x": 0.18,
+          "y": 0.16,
+          "width": 0.28,
+          "height": 0.22
+        },
+        {
+          "id": "p43-target-2",
+          "x": 0.58,
+          "y": 0.38,
+          "width": 0.26,
+          "height": 0.2
+        },
+        {
+          "id": "p43-target-3",
+          "x": 0.25,
+          "y": 0.62,
+          "width": 0.3,
+          "height": 0.18
+        }
+      ]
+    },
+    "44": {
+      "target": {
+        "id": "p44-target-1",
+        "x": 0.303,
+        "y": 0.396,
+        "width": 0.45,
+        "height": 0.1
+      },
+      "targets": [
+        {
+          "id": "p44-target-1",
+          "x": 0.303,
+          "y": 0.396,
+          "width": 0.45,
+          "height": 0.1
+        },
+        {
+          "id": "p44-target-2",
+          "x": 0.543,
+          "y": 0.497,
+          "width": 0.226,
+          "height": 0.185
+        },
+        {
+          "id": "p44-target-3",
+          "x": 0.098,
+          "y": 0.798,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "45": {
+      "target": {
+        "id": "p45-target-1",
+        "x": 0.123,
+        "y": 0.614,
+        "width": 0.426,
+        "height": 0.206
+      },
+      "targets": [
+        {
+          "id": "p45-target-1",
+          "x": 0.123,
+          "y": 0.614,
+          "width": 0.426,
+          "height": 0.206
+        },
+        {
+          "id": "p45-target-2",
+          "x": 0.444,
+          "y": 0.32,
+          "width": 0.441,
+          "height": 0.271
+        },
+        {
+          "id": "p45-target-3",
+          "x": 0.755,
+          "y": 0.098,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "46": {
+      "target": {
+        "id": "p46-target-1",
+        "x": 0.16,
+        "y": 0.2,
+        "width": 0.28,
+        "height": 0.22
+      },
+      "targets": [
+        {
+          "id": "p46-target-1",
+          "x": 0.16,
+          "y": 0.2,
+          "width": 0.28,
+          "height": 0.22
+        },
+        {
+          "id": "p46-target-2",
+          "x": 0.6,
+          "y": 0.22,
+          "width": 0.26,
+          "height": 0.2
+        },
+        {
+          "id": "p46-target-3",
+          "x": 0.34,
+          "y": 0.58,
+          "width": 0.34,
+          "height": 0.22
+        }
+      ]
+    },
+    "47": {
+      "target": {
+        "id": "p47-target-1",
+        "x": 0.2,
+        "y": 0.15,
+        "width": 0.25,
+        "height": 0.2
+      },
+      "targets": [
+        {
+          "id": "p47-target-1",
+          "x": 0.2,
+          "y": 0.15,
+          "width": 0.25,
+          "height": 0.2
+        },
+        {
+          "id": "p47-target-2",
+          "x": 0.62,
+          "y": 0.32,
+          "width": 0.24,
+          "height": 0.21
+        },
+        {
+          "id": "p47-target-3",
+          "x": 0.18,
+          "y": 0.56,
+          "width": 0.27,
+          "height": 0.19
+        },
+        {
+          "id": "p47-target-4",
+          "x": 0.58,
+          "y": 0.68,
+          "width": 0.25,
+          "height": 0.16
+        }
+      ]
+    },
+    "48": {
+      "target": {
+        "id": "p48-target-1",
+        "x": 0.125,
+        "y": 0.179,
+        "width": 0.259,
+        "height": 0.146
+      },
+      "targets": [
+        {
+          "id": "p48-target-1",
+          "x": 0.125,
+          "y": 0.179,
+          "width": 0.259,
+          "height": 0.146
+        },
+        {
+          "id": "p48-target-2",
+          "x": 0.519,
+          "y": 0.175,
+          "width": 0.247,
+          "height": 0.153
+        },
+        {
+          "id": "p48-target-3",
+          "x": 0.134,
+          "y": 0.38,
+          "width": 0.25,
+          "height": 0.159
+        },
+        {
+          "id": "p48-target-4",
+          "x": 0.511,
+          "y": 0.381,
+          "width": 0.252,
+          "height": 0.16
+        },
+        {
+          "id": "p48-target-5",
+          "x": 0.121,
+          "y": 0.609,
+          "width": 0.279,
+          "height": 0.153
+        },
+        {
+          "id": "p48-target-6",
+          "x": 0.502,
+          "y": 0.607,
+          "width": 0.288,
+          "height": 0.155
+        },
+        {
+          "id": "p48-target-7",
+          "x": 0.385,
+          "y": 0.774,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "49": {
+      "target": {
+        "id": "p49-target-1",
+        "x": 0.71,
+        "y": 0.334,
+        "width": 0.195,
+        "height": 0.1
+      },
+      "targets": [
+        {
+          "id": "p49-target-1",
+          "x": 0.71,
+          "y": 0.334,
+          "width": 0.195,
+          "height": 0.1
+        },
+        {
+          "id": "p49-target-2",
+          "x": 0.351,
+          "y": 0.429,
+          "width": 0.45,
+          "height": 0.288
+        },
+        {
+          "id": "p49-target-3",
+          "x": 0.119,
+          "y": 0.675,
+          "width": 0.367,
+          "height": 0.219
+        },
+        {
+          "id": "p49-target-4",
+          "x": 0.752,
+          "y": 0.103,
+          "width": 0.131,
+          "height": 0.101
+        }
+      ]
+    },
+    "50": {
+      "target": {
+        "id": "p50-target-1",
+        "x": 0.093,
+        "y": 0.518,
+        "width": 0.45,
+        "height": 0.28
+      },
+      "targets": [
+        {
+          "id": "p50-target-1",
+          "x": 0.093,
+          "y": 0.518,
+          "width": 0.45,
+          "height": 0.28
+        },
+        {
+          "id": "p50-target-2",
+          "x": 0.529,
+          "y": 0.138,
+          "width": 0.366,
+          "height": 0.189
+        }
+      ]
+    }
+  }
+}
