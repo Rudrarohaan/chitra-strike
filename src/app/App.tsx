@@ -1,4 +1,5 @@
 import { useState, useCallback } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { ScreenState, Player, PlayerId } from '../types/game';
 import LandingScreen from '../screens/LandingScreen';
 import SetupScreen from '../screens/SetupScreen';
@@ -109,6 +110,7 @@ function App() {
           onMainMenu={handleMainMenu}
         />
       )}
+      <Analytics />
     </div>
   );
 }
